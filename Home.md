@@ -3,4 +3,8 @@ Welcome to the Samarth-Coordinator wiki!
 - [About Samarth](https://github.com/stackroute/Samarth-Coordinator/wiki/About-Samarth) 
 - [About Samarth Coordinator](https://github.com/stackroute/Samarth-Coordinator/wiki/About-SamarthCoordinator) 
 - [Features](https://github.com/stackroute/Samarth-Coordinator/wiki/Features)
+<<<<<<< HEAD
 - [Activity Streams](https://github.com/stackroute/Samarth-Coordinator/wiki/Activity-Streams)
+=======
+- [Circle Component](https://github.com/stackroute/Samarth-Coordinator/wiki/circleComponent)
+>>>>>>> 360d0034e7e24091cf758456f4165b72b7d4ad58
