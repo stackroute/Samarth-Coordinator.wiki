@@ -9,3 +9,5 @@ Welcome to the Samarth-Coordinator wiki!
 - [Circle Component](https://github.com/stackroute/Samarth-Coordinator/wiki/circleComponent)
 >>>>>>> 360d0034e7e24091cf758456f4165b72b7d4ad58
 - [Query Generation on Profile Components](https://github.com/stackroute/Samarth-Coordinator/wiki/Query-Generation-on-profile)
+- [Skill profile management](https://github.com/stackroute/Samarth-Coordinator/wiki/SkillProfileManagement)
+- [Placement management](https://github.com/stackroute/Samarth-Coordinator/wiki/placementManagement)
