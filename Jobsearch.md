@@ -1,17 +1,17 @@
 ### Job Search
--  it should be in input filed 
+-  it will contain an input filed which we can type the companies we want
 
-- it used to search the Job for the candidates by filters
+- and also we can use the filter also for fast search
 
 
 
 
 ### Views of Job Search
-- View 1 : It will be in right side of the homepage in side there will be a Filter,if we pressed the details for which the job for IT,Non IT etc..,
-- View 2 : If enter and pressed that it will goes to new view which consist of all the job which the Placement Coordinator wants.
+- View1 : It will be in right side of the homepage, in side there will be a Filter,if we pressed the filter it shows the  details of job in dropdown eg.for IT,Non IT etc..,
+- View 2 : Once we done with the filter section we can type the company name which we want and click on search button it will take us into new view .It consist of the details which we want
 
 
 
 
 ### Roles using the Follow-ups & Communication
-- Role 1 : Placement Coordinator can search for the job 
+-  Placement Coordinator can search for the job and Candidates are also can do the same 
