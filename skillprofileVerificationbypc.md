@@ -8,7 +8,7 @@
 - if any mistakes are there in skill profile intimate to candidate.
 
 ### Views of Accessprofile
-- <Skillprofile> : Here we have to view the skill profile details
+- Skillprofile : Here we have to view the skill profile details
 
 
 ### Roles using the Accessprofile
