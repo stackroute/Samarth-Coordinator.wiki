@@ -16,4 +16,4 @@
 
 
 ### Roles using the Follow-ups & Communication
-- Role 1 : Placement Coordinator
+- Role 1 : Placement Coordinator have to communicate between the Job provider and Candidates.
