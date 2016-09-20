@@ -1,0 +1,17 @@
+### Job Search
+-  it should be in input filed 
+
+- it used to search the Job for the candidates
+
+
+
+
+### Views of Job Search
+- View 1 : It will be in right side of the homepage in side there will be a Filter,if we pressed the details for which the job for IT,Non IT etc..,
+- View 2 : If enter and pressed that it will goes to new view which consist of all the job which the Placement Coordinator wants.
+
+
+
+
+### Roles using the Follow-ups & Communication
+- Role 1 : Placement Coordinator
