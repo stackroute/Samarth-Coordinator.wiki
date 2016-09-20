@@ -4,7 +4,6 @@ Welcome to the Samarth-Coordinator wiki!
 - [Features](https://github.com/stackroute/Samarth-Coordinator/wiki/Features)
 - [CandidateSearch](https://github.com/stackroute/Samarth-Coordinator/wiki/CandidateSearch)
 - [Recommendations(J2C,C2J)](https://github.com/stackroute/Samarth-Coordinator/wiki/Recommendations(J2C,C2J))
-- [Circle Component](https://github.com/stackroute/Samarth-Coordinator/wiki/circleComponent)
 - [Followups](https://github.com/stackroute/Samarth-Coordinator/wiki/Followups)
 - [Activity Streams](https://github.com/stackroute/Samarth-Coordinator/wiki/Activity-Stream)
 - [Circle Component](https://github.com/stackroute/Samarth-Coordinator/wiki/circleComponent)
