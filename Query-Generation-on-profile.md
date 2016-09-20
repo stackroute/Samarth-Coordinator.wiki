@@ -3,7 +3,7 @@
 ### Functionality
 
 1. Possible Queries
-    * **Sill Based**: The skill profile of a candidate have a particular       skill and a query can be generated to find the possible jobs for him based on the skill
+    * **Skill Based**: The skill profile of a candidate have a particular       skill and a query can be generated to find the possible jobs for him based on the skill
     * **Location Based**: The candidate resides in a particular location and may be looking for a job in his locality so a query to find a job in his locality.
     * **Experience Based**: The Candidate may want to work in a company or any area where experience is required.
     * **Jobs Opened** : The candidate want a job which has a opening means that job should not have been closed by the job provider.
