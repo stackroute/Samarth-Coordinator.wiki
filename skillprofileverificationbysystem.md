@@ -7,7 +7,7 @@
 - verify the experience with course completion year.
 
 ### Views of Accessprofile
-- <skillprofile> : Here we have to view the skill profile details
+- skillprofile : Here we have to view the skill profile details
 
 
 ### Roles using the Accessprofile
