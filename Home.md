@@ -1,20 +1,3 @@
-<<<<<<< HEAD
-Welcome to the Samarth-Coordinator wiki!
-
-- [About Samarth](https://github.com/stackroute/Samarth-Coordinator/wiki/About-Samarth) 
-- [About Samarth Coordinator](https://github.com/stackroute/Samarth-Coordinator/wiki/About-SamarthCoordinator) 
-- [Features](https://github.com/stackroute/Samarth-Coordinator/wiki/Features)
-- [Activity Streams](https://github.com/stackroute/Samarth-Coordinator/wiki/Activity-Stream)
-- [Circle Component](https://github.com/stackroute/Samarth-Coordinator/wiki/circleComponent)
-- [Query Generation on Profile Components](https://github.com/stackroute/Samarth-Coordinator/wiki/Query-Generation-on-profile)
-- [Searching data on Graph](https://github.com/stackroute/Samarth-Coordinator/wiki/Searching-on-graph)
-- [Skill profile management](https://github.com/stackroute/Samarth-Coordinator/wiki/SkillProfileManagement)
-- [Placement management](https://github.com/stackroute/Samarth-Coordinator/wiki/placementManagement)
-- [Authentication](https://github.com/stackroute/Samarth-Coordinator/wiki/Authentication)
-- [Role Access Control](https://github.com/stackroute/Samarth-Coordinator/wiki/Role-Access-Control)
-- [Coordinator management](https://github.com/stackroute/Samarth-Coordinator/wiki/coordinatormanagement)
-- [Job profile verification](https://github.com/stackroute/Samarth-Coordinator/wiki/jobProfileVerification)
-=======
 Welcome to the Samarth-Coordinator wiki!
 - [About Samarth](https://github.com/stackroute/Samarth-Coordinator/wiki/About-Samarth)
 - [About Samarth Coordinator](https://github.com/stackroute/Samarth-Coordinator/wiki/About-SamarthCoordinator)
@@ -38,4 +21,3 @@ Welcome to the Samarth-Coordinator wiki!
 - [Building Profile Data](https://github.com/stackroute/Samarth-Coordinator/wiki/buildingProfileData)
 - [Skill Profile Verification by Coordinators](https://github.com/stackroute/Samarth-Coordinator/wiki/skillprofileVerificationbypc)
 - [System Driven Profile Verification](https://github.com/stackroute/Samarth-Coordinator/wiki/skillprofileVerificationbysystem)
->>>>>>> 71c035519edd2029ca7a6051305b73b6d2a17816
