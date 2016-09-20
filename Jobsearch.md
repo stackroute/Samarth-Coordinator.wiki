@@ -1,5 +1,5 @@
 ### Job Search
--  it should be in input filed x	
+-  it should be in input filed 
 
 - it used to search the Job for the candidates by filters
 
