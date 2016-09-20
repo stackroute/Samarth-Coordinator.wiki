@@ -11,3 +11,5 @@ Welcome to the Samarth-Coordinator wiki!
 - [Placement management](https://github.com/stackroute/Samarth-Coordinator/wiki/placementManagement)
 - [Authentication](https://github.com/stackroute/Samarth-Coordinator/wiki/Authentication)
 - [Role Access Control](https://github.com/stackroute/Samarth-Coordinator/wiki/Role-Access-Control)
+- [Coordinator management](https://github.com/stackroute/Samarth-Coordinator/wiki/coordinatormanagement)
+- [Job profile verification](https://github.com/stackroute/Samarth-Coordinator/wiki/jobProfileVerification)
