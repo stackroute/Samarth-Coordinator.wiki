@@ -1,7 +1,7 @@
 ### Job Search
--  it should be in input filed 
+-  it should be in input filed x	
 
-- it used to search the Job for the candidates
+- it used to search the Job for the candidates by filters
 
 
 
@@ -14,4 +14,4 @@
 
 
 ### Roles using the Follow-ups & Communication
-- Role 1 : Placement Coordinator
+- Role 1 : Placement Coordinator can search for the job 
