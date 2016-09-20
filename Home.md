@@ -12,8 +12,7 @@ Welcome to the Samarth-Coordinator wiki!
 - [Features](https://github.com/stackroute/Samarth-Coordinator/wiki/Features)
 <<<<<<< HEAD
 - [Circle Component](https://github.com/stackroute/Samarth-Coordinator/wiki/circleComponent)
-[System Driven Transparency](https://github.com/stackroute/Samarth-Coordinator/wiki/systemDrivenTransparency)
-[Building Profile Data](https://github.com/stackroute/Samarth-Coordinator/wiki/buildingProfileData)
+
 =======
 <<<<<<< HEAD
 - [Followups](https://github.com/stackroute/Samarth-Coordinator/wiki/Followups)
@@ -29,3 +28,5 @@ Welcome to the Samarth-Coordinator wiki!
 >>>>>>> 90253e6418a6a4426a4f3f25beac1534fe7bb124
 >>>>>>> 7feaa988eea32c8eef148333eba5f9b828b07db5
 >>>>>>> 81e12ad0900fcd370a4fcf0efb847ba22a35ef92
+- [System Driven Transparency](https://github.com/stackroute/Samarth-Coordinator/wiki/systemDrivenTransparency)
+- [Building Profile Data](https://github.com/stackroute/Samarth-Coordinator/wiki/buildingProfileData)
