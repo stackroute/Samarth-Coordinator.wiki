@@ -9,7 +9,7 @@
 
 
 ### Views of Follow-ups & Communication
-- View 1 : It will be in right side of the homepage as Dropdown,if we pressed the links for which the queries for both side will display
+- View 1 : It will be in right side of the homepage as Drop down,if we pressed the links for which the queries for both side will display
 - View 2 : If we pressed that it will goes to new view which consist of all the links by date-wise in default,Once link is pressed it will show the full details in same page as expanding.We can have
  a two button there so that we can contact to both of them.
 
