@@ -27,6 +27,7 @@
    * superior person will get the remove from the circle button to remove the officer ,coordinator, candidate.
 
 ### Roles 
-Role 1:- P.C. will be using it.
-Role 2 :-System Admin will make the circle. 
+ 1. P.C. will be using it.
+ 2. System Admin use it. 
+ 3. candidate will use it
 
