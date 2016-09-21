@@ -6,10 +6,10 @@
 - Pagination : It should have pagination to look through all the search results.  
 
 ###Views Of Functionality
-- Candidate Profile : This view is responsible to view all the candidates.
-- Search candidate : This View is responsible to filter out candidates based on the requirement.
+-
+- 
 
 ###Roles
 - Placement Coordinator : Placement Coordinator can do all the functionalities.
-- Managers : Managers who are supervising placement coordinators can also do the functionalities.  
+- Managers (Officer) : Managers who are supervising placement coordinators can also do the functionalities.  
 
