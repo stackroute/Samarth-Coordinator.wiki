@@ -12,6 +12,7 @@
 4. people can exit from the circle.
    *  people can exit by them selves.
    *  any superior person can remove the by the group.   
+
 ### views of Functionality
 
 
