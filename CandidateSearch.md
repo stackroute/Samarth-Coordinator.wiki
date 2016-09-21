@@ -9,7 +9,7 @@
 ###Views of Candidate search
 - This view should have a search box to search the candidate profiles. The search results should be displayed in a list. The list should display a basic details of the candidate profile.
 - To view a candidate profile quickly we can navigate to new view where we can display the detailed candidate skill profile.
-- The Navigation bar should have options to search candidate profile from other coordinators,circles created by coordinator and to find similar profiles.
+- The Navigation bar should have options to search candidate profile from other coordinators,circles created by coordinator.
 
 ###Roles
 - Placement Coordinator : Placement Coordinator does all the functionalities.
