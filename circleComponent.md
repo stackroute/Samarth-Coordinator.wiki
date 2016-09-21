@@ -61,9 +61,9 @@
 		]
 
 ### examples 
--Location can be a circle :- 
- * System admin can create circle Add coordinator or officer to the circle.
- * coordinator can create circle and add candidate or jobs to that circle.
+- Location can be a circle :- 
+  * System admin can create circle Add coordinator or officer to the circle.
+  * coordinator can create circle and add candidate or jobs to that circle.
 - Industrious can be a circle :- 
   * System admin can create circle Add coordinator or officer to the circle.
   * coordinator can create circle and add candidate or jobs to that circle.
