@@ -1,9 +1,12 @@
 ### Functionality
-- Building Profile data and heuristics in Graph for Profile (Jobs, Candidates) :- in this we will bild the profile in graphical maner to compair jobs an candidate needs and expaction.
+1. Creating the relationship.
+2. Add circles to the relationship.
+3. remove relationship.  
+ 
 
 ### views
-- Coordinatior can see the profiles of candidates and job graphicaly 
-- Candidate and job Provider can also see the profiles of candidates and job graphicaly
+- Coordinator and system admin can create or add the relationship by clicking the button then relationship will come in input box then they can edit it and save that also. 
+- 
 
 ### Roles
-- This will refelect the statical profile of candidate and jobs 
+- this can we done by System admin ,officer, coordinator.
