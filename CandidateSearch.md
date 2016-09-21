@@ -1,13 +1,15 @@
 ##Candidate Profile Search
 ###Functionalities
-- Profile Search : It should able to view all  the candidates profiles in a list and it should be viewed quickly. The results are sorted with ratings given by the coordinator.
+- Profile Search : It should able to search the candidates profiles and it should be viewed quickly. The results are sorted with ratings given by the coordinator.
 - Searching profiles from other P.C  : It should able to search candidates profiles under other placement coordinators.
 - Saving search results  : It should able to save the search results in a temporary circle and it should be deleted after use.
 - Pagination : It should have pagination to look through all the search results.  
 
-###Views Of Functionality
--
-- 
+###Views of Candidate search
+- This view should have a search box to search the candidate profiles. The search results should be displayed in a list. The list should display a basic details of the candidate profile.
+- To view a candidate profile quickly we can navigate to new view where we can display the detailed candidate skill profile.
+- The Navigation bar should have options to search candidate profile from other coordinators.  
+
 
 ###Roles
 - Placement Coordinator : Placement Coordinator can do all the functionalities.
