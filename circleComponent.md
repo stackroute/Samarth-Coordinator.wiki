@@ -31,3 +31,16 @@
  2. System Admin use it. 
  3. candidate will use it
 
+### Json for Circle
+
+[
+     circle:{
+            id:index,
+            name:text,
+            personAdded:[{Person1},{Person2},{Person3}],
+            circletype:text,
+     }
+
+]
+
+### wire frame
