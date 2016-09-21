@@ -3,10 +3,10 @@
 
 ### Functionality
 
-1. Create a circle:- a circle can be created by admin,manager,or coordinator or it can be created by system to provide grouping.     
+1. Create a circle:- a circle can be created by system admin,officer ,or coordinator or it can be created by system to provide grouping.     
 2. Add the people to the circle:-
-   * admin can add the manager to the circle
-   * manager can add the coordinator to the circle.
+   * system admin can add the manager to the circle
+   * officer can add the coordinator to the circle.
    * coordinator can add the candidate and jobs to the circle (this circle should be dynamic). 
 3. People can join the circle.
 4. people can exit from the circle.
@@ -15,8 +15,18 @@
 
 ### views of Functionality
 
+1. In System admin starting page there will we one link or tab for circles.
+   inside it.
+    * create circle button.
+2. Add participant button :- it will be inside the circle or group.
+3. Join the circle 
+   * it will come inside the coordinator profile page.
+   * it will come inside the candidate profile page.
+4. exit from the circle
+   * officer ,coordinator, candidate will get the exit from the circle button in circle they are already added.  
+   * superior person will get the remove from the circle button to remove the officer ,coordinator, candidate.
 
 ### Roles 
 Role 1:- P.C. will be using it.
-Role 2 :- Admin will make the circle. 
+Role 2 :-System Admin will make the circle. 
 
