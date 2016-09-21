@@ -2,8 +2,9 @@
 - <Functionality 1> : Admin can register pc
 
 ### Views of Functionality
-	- <View 1> :In the home page there will we a tab called PC when we click it.
-                    It provide different links like Task,Circles,Location,IT/NonIT.Each link contains different functionalities.
+- <View 1> :        In the home page there will we a tab called PC when we click it.
+                    It provide different links like Task,Circles,Location,IT/NonIT.
+                    Each link contains different functionalities.
 
 ### Roles using the <Functionality>
 - <Role 1>:PC
