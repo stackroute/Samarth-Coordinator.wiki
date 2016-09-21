@@ -1,4 +1,4 @@
-### Job Search
+### Functionalities Job Search
 - It will contain an input filed which we can type what ever jobs we want.
 - We can use the filter also for fast search
 - Saving can be done by the save icon in the job profile by user or coordinates,we can view also in dropdown.
