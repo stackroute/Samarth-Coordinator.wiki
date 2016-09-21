@@ -1,4 +1,5 @@
-## Circles :- a circle is a logical group which can be of any type .it is a group of people   
+## Circles 
+   * a circle is a logical group which can be of any type .it is a group of people   
 
 ### Functionality
 
