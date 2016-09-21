@@ -9,10 +9,9 @@
 ###Views of Candidate search
 - This view should have a search box to search the candidate profiles. The search results should be displayed in a list. The list should display a basic details of the candidate profile.
 - To view a candidate profile quickly we can navigate to new view where we can display the detailed candidate skill profile.
-- The Navigation bar should have options to search candidate profile from other coordinators.
+- The Navigation bar should have options to search candidate profile from other coordinators,circles created by coordinator and to find similar profiles.
 
-- <s>American</s>
 ###Roles
-- Placement Coordinator : Placement Coordinator can do all the functionalities.
-- Managers (Officer) : Managers who are supervising placement coordinators can also do the functionalities.  
+- Placement Coordinator : Placement Coordinator does all the functionalities.
+- Managers (Officer) : Managers (Officer) who are supervising placement coordinators can also do the functionalities.  
 
