@@ -3,12 +3,7 @@
 ### Functionality
 1. ***ViewProfiles***: Placement coordinator can view the candidate skill profiles who belong to somekind of  circle(location,skill,industry etc.)
 
-<<<<<<< HEAD
 2. ***VerifyProfile***: Placement coordinator can verify the candidate skill profile and view his complete details.
-=======
-### Views of Accessprofile
-- Skillprofile : Here we have to view the skill profile details
->>>>>>> 0c06e9718ebcb25bd85cf4cd849dd5f32e594f7a
 
 3. ***Assign Badges***: Placement coordinator can assign badges based on verified,not verified,social networks used/not used.
 
@@ -35,6 +30,9 @@
 ### Roles using the Viewprofile
 - Placement Coordinator : Coordinator can view the skill profiles.
 - Officer : can also verify the candidate skill profiles and look for any descrepancies.
+
+
+
 
 
 
