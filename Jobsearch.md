@@ -1,14 +1,16 @@
 ### Job Search
--  it will contain an input filed which we can type the companies we want
+-  it will contain an input filed which we can type what ever jobs we want.
 
-- and also we can use the filter also for fast search
+- We can use the filter also for fast search
+- Saving can be done by the save icon in the job profile by user or coordinates
+- 
 
 
 
 
 ### Views of Job Search
-- View1 : It will be in right side of the homepage, in side there will be a Filter,if we pressed the filter it shows the  details of job in dropdown eg.for IT,Non IT etc..,
-- View 2 : Once we done with the filter section we can type the company name which we want and click on search button it will take us into new view .It consist of the details which we want
+- View1 : It will be in right side of the homepage and down of home page the single text input field be there we can type what ever job we want.in that right side of the search,if we hover that icon it will show the dropdown of categories which we want to select 
+- View 2 :If we select that categories it will display a dialog or form.(according to categories).
 
 
 
