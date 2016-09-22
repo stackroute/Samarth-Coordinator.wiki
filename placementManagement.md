@@ -7,7 +7,7 @@
 - Job post view : this view will be an input form for posting new job. Will contains input fields for the required details for posting a job and a submitting button for post the job. Will show a message of success or error below the submit button.
 
 #### Wireframe for Posting a job
-- ![Wireframe for posting Job](https://github.com/stackroute/Samarth-Coordinator/wiki/jobPost.jpeg)
+- ![Wireframe for posting Job](https://github.com/stackroute/Samarth-Coordinator/wiki/jobPost.jpg)
 
 #### Roles using the Posting
 - Coordinator, officer : Coordinator can post new job on behalf of job provider.
