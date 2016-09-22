@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 ##  Authentication (Identification, Authentication)
 
 ### Functionality 
@@ -36,4 +36,4 @@
 ### Roles using the <Functionality>
 - <Role 1> : Admin - Admin provides approval/rejection for all those who want to register as Admin, Placement Co-ordinator. 
 - <Role 2> : Admin, Placement-Coordinator - They can use the component to register to the website.
->>>>>>> 7b05a4d838fb0a4799337f1ac2c180df8d406430
+
