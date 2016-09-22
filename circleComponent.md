@@ -37,7 +37,7 @@
 	            id:index,
 	            name:text,
 	            personAdded:[{Person1},{Person2},{Person3}],
-	            circletype:text,
+	            circleDiscription:text,
 	     }
 
 	]
@@ -49,12 +49,12 @@
 		            id:index,
 		            name:text,
 		            personAdded:[{Person1},{Person2},{Person3}],
-		            circletype:text,
+		            circleDiscription:text,
 		            circle:{
 		                  id:index,
 		                  name:text,
 		                  personAdded:[{Person1},{Person2},{Person3}],
-		                  circletype:text,
+		                  circleDiscription:text,
 		             }
 		     }
 
@@ -67,3 +67,6 @@
 - Industrious can be a circle :- 
   * System admin can create circle Add coordinator or officer to the circle.
   * coordinator can create circle and add candidate or jobs to that circle.
+
+### wire Frames of circles
+- https://samarth-stackroute.slack.com/messages/wave-9/details/
