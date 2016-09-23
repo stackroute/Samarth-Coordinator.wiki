@@ -20,4 +20,47 @@
 ### Roles using the Follow-ups & Communication
 -  Placement Coordinator can search for the job and Candidates are also can do the same 
 
-Images:[https://samarth-stackroute.slack.com/messages/wave-9/](https://samarth-stackroute.slack.com/messages/wave-9/)
+- Images:[https://samarth-stackroute.slack.com/messages/wave-9/](https://samarth-stackroute.slack.com/messages/wave-9/)
+
+### JSON STRUCTURE:
+{
+    "Jobs": [{
+        "id": "id",
+        "EmployerDetails": {
+            "EmployerName": "nameOfEmployer",
+            "EmployerDescription": "Description about employer",
+            "ContactDetails": [{
+                "ContactPersonName": "Name of person to be contact",
+                "ContactNumber": "phone number",
+                "Email": "email"
+            }]
+        },
+        "JobDetails": {
+            "JobRole": "role or position of job",
+            "JobDescription": "Description about job",
+            "Location": "location of job",
+            "SkillsRequired": [{
+                "SkillName": "name of skill required"
+            }],
+            "InterviewLastDate": "date for interview",
+            "NoOfVacancies": "number of vacancies",
+            "ExperienceRequired": "experience required",
+            "EligibilityCriteria": {
+                "EducationDetails": [{
+                    "CourseName": "Course name",
+                    "yearOfPassing": "year of passing",
+                    "minimumPercentage": "minimum percentage"
+                }],
+                "CertificationRequired": [{
+                    "CertificationName": "name of certification required"
+                }]
+            },
+            "SalaryOffered": "offered salary",
+            "AnyOtherInformation": "other details - text"
+        },
+        "jobStatus":"status of job - (open, closed)"
+    }]
+}
+
+
+
