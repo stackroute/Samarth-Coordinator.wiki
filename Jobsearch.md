@@ -19,3 +19,5 @@
 
 ### Roles using the Follow-ups & Communication
 -  Placement Coordinator can search for the job and Candidates are also can do the same 
+
+Images:[https://samarth-stackroute.slack.com/messages/wave-9/](https://samarth-stackroute.slack.com/messages/wave-9/)
