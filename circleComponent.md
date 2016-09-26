@@ -38,6 +38,8 @@
 	            name:text,
 	            personAdded:[{Person1},{Person2},{Person3}],
 	            circleDiscription:text,
+                    circleType:["forGroup","public","onlyMe"]
+                    picture:'url'
 	     }
 
 	]
@@ -50,11 +52,15 @@
 		            name:text,
 		            personAdded:[{Person1},{Person2},{Person3}],
 		            circleDiscription:text,
+                            circleType:["forGroup","public","onlyMe"]
+                            picture:'url'
 		            circle:{
 		                  id:index,
 		                  name:text,
 		                  personAdded:[{Person1},{Person2},{Person3}],
 		                  circleDiscription:text,
+                                  circleType:["forGroup","public","onlyMe"]
+                                  picture:'url'
 		             }
 		     }
 
