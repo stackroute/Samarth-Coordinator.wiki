@@ -32,39 +32,39 @@
  3. candidate will use it
 
 ### Json for Circle
-	[
+	 [
 	     circle:{
 	            id:index,
 	            name:text,
 	            personAdded:[{Person1},{Person2},{Person3}],
 	            circleDiscription:text,
-                    circleType:["forGroup","public","onlyMe"],
-                    picture:'url'
+                circleType:["forGroup","public","onlyMe"],
+                picture:'url'
 	     }
 
 	]
-         
         (or)
 
-        [
+          [
 		     circle:{
 		            id:index,
 		            name:text,
 		            personAdded:[{Person1},{Person2},{Person3}],
 		            circleDiscription:text,
-                            circleType:["forGroup","public","onlyMe"],
-                            picture:'url'
+                    circleType:["forGroup","public","onlyMe"],
+                    picture:'url'
 		            circle:{
 		                  id:index,
 		                  name:text,
 		                  personAdded:[{Person1},{Person2},{Person3}],
 		                  circleDiscription:text,
-                                  circleType:["forGroup","public","onlyMe"],
-                                  picture:'url'
+                          circleType:["forGroup","public","onlyMe"],
+                          picture:'url'
 		             }
 		     }
 
-		]
+	]
+    
 
 ### examples 
 - Location can be a circle :- 
