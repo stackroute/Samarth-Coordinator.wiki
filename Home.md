@@ -14,8 +14,6 @@
 - [Placement management](https://github.com/stackroute/Samarth-Coordinator/wiki/placementManagement)
 - [System Driven Transparency](https://github.com/stackroute/Samarth-Coordinator/wiki/systemDrivenTransparency)
 - [Building Profile Data](https://github.com/stackroute/Samarth-Coordinator/wiki/buildingProfileData)
-- [Skill Profile Verification by Coordinators](https://github.com/stackroute/Samarth-Coordinator/wiki/skillprofileVerificationbypc)
-- [System Driven Profile Verification](https://github.com/stackroute/Samarth-Coordinator/wiki/skillprofileVerificationbysystem)
 - [Job search](https://github.com/stackroute/Samarth-Coordinator/wiki/Jobsearch)
 - [Coordinator management](https://github.com/stackroute/Samarth-Coordinator/wiki/coordinatormanagement)
 - [Job profile verification](https://github.com/stackroute/Samarth-Coordinator/wiki/jobProfileVerification)
