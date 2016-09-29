@@ -36,36 +36,15 @@
 	     circle:{
 	            id:index,
 	            name:text,
-	            personAdded:[{Person1},{Person2},{Person3}],
 	            circleDiscription:text,
-                circleType:["forGroup","public","onlyMe"],
+                circleType:["Impromptu","profiling","Social"],
+                visuality:["public","Personal","shared"],
+                Creator :[{person}],
                 picture:'url'
 	     }
 
 	]
-        (or)
-
-          [
-		     circle:{
-		            id:index,
-		            name:text,
-		            personAdded:[{Person1},{Person2},{Person3}],
-		            circleDiscription:text,
-                    circleType:["forGroup","public","onlyMe"],
-                    picture:'url'
-		            circle:{
-		                  id:index,
-		                  name:text,
-		                  personAdded:[{Person1},{Person2},{Person3}],
-		                  circleDiscription:text,
-                          circleType:["forGroup","public","onlyMe"],
-                          picture:'url'
-		             }
-		     }
-
-	]
-    
-
+   
 ### examples 
 - Location can be a circle :- 
   * System admin can create circle Add coordinator or officer to the circle.
