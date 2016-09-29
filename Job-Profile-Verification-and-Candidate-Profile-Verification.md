@@ -25,7 +25,10 @@
 - should verify the certificates of the company.
 - should verify the job families whether the job is present or not
 - should verify the salary provided by the company is acceptable or not.
---------------------------------------------------------------------------------------------------------------------------
+
+
+__________________________________________________________________________________________________________________________
+
 ### Functionality for Candidate Profile Verification 
 - the Candidate verification is consist of verifying the candidate  details by placement coordinators .
 - for that we need a list of non-verified  Candidate profile.
