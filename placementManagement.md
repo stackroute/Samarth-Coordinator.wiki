@@ -5,8 +5,10 @@
 
 #### Views of Posting
 - Job post view : this view will be an input form for posting new job. Will contains input fields for the required details for posting a job and a submitting button for post the job. Will show a message of success or error below the submit button.
-
-#### Wireframe for Posting a job
+- There should be two portfolios for the job Profile card.
+..* one is for job card with some essential details - job role, location, skills required, experience, employer name.
+..* another one is for job card with all the details.
+#### Wireframe for Posting a job - (this wireframe contains the details required. This needs to be changed. Will design the new view and upload it once done.)
 - ![Wireframe for posting Job](https://github.com/stackroute/Samarth-Coordinator/wiki/postJob.jpg)
 
 #### Roles using the Posting
@@ -68,6 +70,8 @@
             "SalaryOffered": "offered salary",
             "AnyOtherInformation": "other details - text"
         },
+        "jobPostDate":"date when the job is posted",
+        "lastUpdateDate":"last updated date",
         "jobStatus":"status of job - (open, closed)"
     }]
 }
