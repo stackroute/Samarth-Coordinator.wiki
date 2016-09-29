@@ -4,7 +4,7 @@
 - once we are clicked circles it will show the list of non-verified list of jobs.
 - by clicking the list it will get into new view which is consist of full details about the job in form.
 - the form consist of details about the job and buttons.
-- if we click on the Verified button it will show the new dialog box and it consist of text area the Placement coordinator have to write the feedback and click on OK button it will be show the status which was written by the Placementb Coordinator in the end of the profile 
+- if we click on the Verified button it will show the new dialog box and it consist of text area the Placement coordinator have to write the feedback and click on OK button it will be show the status which was written by the Placement Coordinator in the end of the profile 
 
 
 
@@ -28,13 +28,3 @@ ________________________________________________________________________________
 - by clicking the Candidate Verification link it will show the list of non-verified Candidate details
 - by clicking the list it will get into new view which is consist of full details about the  Candidate  in form.
 - the form consist of details about the  Candidate  and buttons.
-- the buttons for Verification Via----> Call
-                                     ,  Message
-                                     ,  IVR
-- another button Verified
-
-### Functionality for Buttons
-- If we click on Verification via it will drop-down the three buttons Call,Message,IVR.
-- Call: The call function will fetch the number details and show the number in modal as link,if we click the link it will automatically connected to call.
-- Message: it will display dialog in the top it consist of TO drop-down if we click that it show the list number we have to select that and text area for typing the message and send button once we write the text and send is clicked it show the message send as alert.
-- IVR: if we click it show the dialog box it consist of numbers(0-9) each function have their own functionality and call button.
