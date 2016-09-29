@@ -15,7 +15,7 @@
 - Message: it will display dialog in the top it consist of TO drop-down if we click that it show the list number we have to select that and text area for typing the message and send button once we write the text and send is clicked it show the message send as alert.
 - IVR: if we click it show the dialog box it consist of numbers(0-9) each function have their own functionality and call button.
 
-### Roles using the <Functionality>
+### Roles 
 
 -  Placement Coordinator
 - placement coordinators will check the company details by manually or through the website or by using google maps.
