@@ -4,9 +4,7 @@
 - once we are clicked circles it will show the list of non-verified list of jobs.
 - by clicking the list it will get into new view which is consist of full details about the job in form.
 - the form consist of details about the job and buttons.
-- if we click on the Verified button it will show the new dialog box and it consist of text area the Placement coordinator have to write the feedback and click on OK button it will be show the status which was written by the Placement Coordinator in the end of the profile 
-
-
+- if we click on the Verified button it will show the new dialog box and it consist of check list where the placement coordinator have to verify all those check list.after verified click the ok button and it will shown below the profile and the badge will be changed.
 
 ### Roles 
 
@@ -24,7 +22,8 @@ ________________________________________________________________________________
 
 ### Functionality for Candidate Profile Verification 
 - the Candidate verification is consist of verifying the candidate  details by placement coordinators .
-- for that we need a list of non-verified  Candidate profile.
-- by clicking the Candidate Verification link it will show the list of non-verified Candidate details
-- by clicking the list it will get into new view which is consist of full details about the  Candidate  in form.
-- the form consist of details about the  Candidate  and buttons.
+- for that we need a list of non-verified candidates,for that we are going to take a list of profession from the circle.
+- once we are clicked circles it will show the list of non-verified list of candidates.
+- by clicking the list it will get into new view which is consist of full details about the candidates in form.
+- the form consist of details about the candidate and buttons.
+- if we click on the Verified button it will show the new dialog box and it consist of check list where the placement coordinator have to verify all those check list.after verified click the ok button and it will shown below the profile and the badge will be changed.
