@@ -21,3 +21,4 @@
 - [Job profile verification](https://github.com/stackroute/Samarth-Coordinator/wiki/jobProfileVerification)
 - [Authentication](https://github.com/stackroute/Samarth-Coordinator/wiki/Authentication)
 - [Role Access Control](https://github.com/stackroute/Samarth-Coordinator/wiki/Role-Access-Control)
+- [Review Discussion Outcomes](https://github.com/stackroute/Samarth-Coordinator/wiki/review)
