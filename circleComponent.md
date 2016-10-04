@@ -43,9 +43,13 @@
                 createdBy :[{person}],
                 createdOn:dateTime(),
                 profilePic:'url',
-                adminOfCircle:[{admin/coordinator}],
-                members:[{member1},{member2}]
-	     }
+                adminOfCircle:[{admin/coordinator}]
+	     },
+             user:{userId:text(unique),
+                   userName:text,
+                   profilePic:'url'
+                   MemberCircle:['nameOfCircle1','nameOfCircle2','nameOfCircle3']
+                  }
 
 	]
    
