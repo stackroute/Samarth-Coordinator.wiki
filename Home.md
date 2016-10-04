@@ -21,3 +21,4 @@
 - [Role Access Control](https://github.com/stackroute/Samarth-Coordinator/wiki/Role-Access-Control)
 - [Review Discussion Outcomes](https://github.com/stackroute/Samarth-Coordinator/wiki/review)
 - [Verification - Profiles (Candidate, Job) By System (Graph driven)](https://github.com/stackroute/Samarth-Coordinator/wiki/verification_system_driven)
+- [Rubric - A Profile Verification and Evaluation Component](https://github.com/stackroute/Samarth-Coordinator/wiki/rubric)
